@@ -1,8 +1,8 @@
 ![Header](assets/IMG_2008.PNG)
 
-### I'M A BEGGINER QA ENGINEER
+### I'M A BEGINER QA ENGINEER
 
-### LANGUGES AND TOOLS
+### LANGUAGES AND TOOLS
 ![POSTMAN](https://img.shields.io/badge/POSTMAN-black?style=for-the-badge&logo=postman&logoColor=orange)
 ![DBeaver](https://img.shields.io/badge/DBeaver-black?style=for-the-badge&logo=DBeaver&logoColor=yellow)
 ![jira](https://img.shields.io/badge/jira-black?style=for-the-badge&logo=jira&logoColor=blue)
