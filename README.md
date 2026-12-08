@@ -13,3 +13,4 @@
 ### CONTACTS
 [![TELEGRAM](https://img.shields.io/badge/TELEGRAM-black?style=for-the-badge&logo=TELEGRAM&logoColor=BLUE)](HTTPS:/t.me/krivozavr)
 [![INSTAGRAM](https://img.shields.io/badge/INSTAGRAM-black?style=for-the-badge&logo=INSTAGRAM&logoColor=B4068E)](HTTPS:/instagram.com/krivozavr)
+[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-black?style=for-the-badge&logo=LINKEDIN&logoColor=B4068E)](HTTPS:/linkedin.com/in/krivozavr/)
