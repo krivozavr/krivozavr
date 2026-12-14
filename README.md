@@ -1,6 +1,6 @@
 ![Header](assets/IMG_2008.PNG)
 
-### JUNIOR MANUAL QA ENGINEER
+### MANUAL QA ENGINEER
 
 **WEB | API | DATABASE TESTING**
 
@@ -8,13 +8,13 @@
 
 ### ABOUT ME
 
-I'm an aspiring Junior Manual QA Engineer with practical knowledge of software testing.
+I am a Manual QA Engineer with practical experience in software testing.
 
-I have completed three educational projects focused on Manual Testing, REST API Testing and Database Testing.
+My background includes testing digital products, verifying user scenarios, identifying defects, and participating in User Acceptance Testing (UAT).
 
-My experience includes testing digital products, checking user scenarios, identifying issues and participating in UAT.
+I am currently continuing to develop my QA skills and am seeking opportunities to advance my career in the IT sector.
 
-Currently developing my QA skills and looking for an opportunity to start my career in IT.
+As part of my training, I completed three projects focused on manual testing, REST API testing, and database testing.
 
 ---
 ### LANGUAGES AND TOOLS
